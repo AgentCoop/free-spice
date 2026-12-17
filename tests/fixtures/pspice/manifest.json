@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "manufacturer": "Texas Instruments",
+  "packages": [
+    {
+      "part": "TPS61022",
+      "revision": "slvmcz3a",
+      "url": "https://www.ti.com/lit/zip/slvmcz3a",
+      "archive_sha256": "320bda8a3447c7aa5ecac3e5aa4e308a46af61d03047e305108babc52d743afe",
+      "archive_bytes": 122591,
+      "files": [
+        {
+          "path": "vendor/TPS61022/original/SLVMCZ3/TPS61022_PSPICE_TRANS/TPS61022_TRANS.lib",
+          "bytes": 19768,
+          "sha256": "13b6bee2d49d985f14e0fbf52158303e04fac20f9b35766185a7ccd9c7cb4c11",
+          "lines": 534,
+          "subcircuits": 30,
+          "elements": 263,
+          "encrypted": false
+        }
+      ]
+    },
+    {
+      "part": "TPS2121",
+      "revision": "slvmco8a",
+      "url": "https://www.ti.com/lit/zip/slvmco8a",
+      "archive_sha256": "6c7c15d8a590a5a338dc9af38870929cc7ca3162bf6e09c55cd2494363ca1266",
+      "archive_bytes": 136435,
+      "files": [
+        {
+          "path": "vendor/TPS2121/original/SLVMCO8/TPS2121_TRANS.lib",
+          "bytes": 32372,
+          "sha256": "e3bacc9dfb1cf6c5b855d0773ce791ea6a2471fe951b1e08be78380b363c5e40",
+          "lines": 746,
+          "subcircuits": 25,
+          "elements": 361,
+          "encrypted": false
+        },
+        {
+          "path": "vendor/TPS2121/original/SLVMCO8/TPS2121_TRANS-PSpiceFiles/TPS2121_STARTUP/TRANS/TRANS.cir",
+          "bytes": 710,
+          "sha256": "eba4b6a378729679a64b9521d3b5826001bdd405a0b21c765fe73431af9ba61b",
+          "lines": 21,
+          "subcircuits": 0,
+          "elements": 0,
+          "encrypted": false
+        }
+      ]
+    },
+    {
+      "part": "TPS61178",
+      "revision": "slvmc02a",
+      "url": "https://www.ti.com/lit/zip/slvmc02a",
+      "archive_sha256": "ddb728930a66c4cd18242ec407a7cba88f092a2e1dd1d9ca2157fa70549819c3",
+      "archive_bytes": 89735,
+      "files": [
+        {
+          "path": "vendor/TPS61178/original/SLVMC02/TPS61178_PSPICE_TRANS/CSD25404Q3.lib",
+          "bytes": 5019,
+          "sha256": "790b23a6630d6fc50b1440d1db88e1e19e8f67f4efe490f38baeb6add30873b7",
+          "lines": 113,
+          "subcircuits": 1,
+          "elements": 16,
+          "encrypted": false
+        },
+        {
+          "path": "vendor/TPS61178/original/SLVMC02/TPS61178_PSPICE_TRANS/TPS61178_TRANS.LIB",
+          "bytes": 23452,
+          "sha256": "88c6fe8a879a6e581218b881bdb50715a4833dcf5ea5c905a47ac9b59bbe63b4",
+          "lines": 626,
+          "subcircuits": 38,
+          "elements": 333,
+          "encrypted": false
+        }
+      ]
+    },
+    {
+      "part": "TPS63070",
+      "revision": "slvmbp8a",
+      "url": "https://www.ti.com/lit/zip/slvmbp8a",
+      "archive_sha256": "235d1a8efd991f8340dafd2e5b7f2d72280a1e1ab129fcc26b6cabf6a0e1cb5f",
+      "archive_bytes": 89078,
+      "files": [
+        {
+          "path": "vendor/TPS63070/original/SLVMBP8/TPS63070_PSPICE_TRANS/TPS63070_TRANS.LIB",
+          "bytes": 20676,
+          "sha256": "251545a36d3a9d9295eb00a061f622ef492035feacaaef2a61bf33f606caddb8",
+          "lines": 580,
+          "subcircuits": 34,
+          "elements": 305,
+          "encrypted": false
+        }
+      ]
+    },
+    {
+      "part": "OPA855",
+      "revision": "sbomb43d",
+      "url": "https://www.ti.com/lit/zip/sbomb43d",
+      "archive_sha256": "2a0ebb55c1063ce7e6400357fe97ba54095e14b7ae71ea8d70a69054cb9bc339",
+      "archive_bytes": 38715,
+      "files": [
+        {
+          "path": "vendor/OPA855/original/opa855_pspice/opa855_a.lib",
+          "bytes": 11106,
+          "sha256": "fef48f9b6594deff28bfe160f4997411d50d5afaad32a08764b9e5bb6f411cf0",
+          "lines": 329,
+          "subcircuits": 15,
+          "elements": 188,
+          "encrypted": false
+        },
+        {
+          "path": "vendor/OPA855/original/opa855_pspice/opa855_pspice-PSpiceFiles/SCHEMATIC1/ac_sweep/AC_Sweep.cir",
+          "bytes": 781,
+          "sha256": "19e2705544fdff3e604940e6c3de4d4e7527a3a6cce3d686af521c8685763f4b",
+          "lines": 22,
+          "subcircuits": 0,
+          "elements": 0,
+          "encrypted": false
+        },
+        {
+          "path": "vendor/OPA855/original/opa855_pspice/opa855_pspice-PSpiceFiles/SCHEMATIC1/schematic1.net",
+          "bytes": 272,
+          "sha256": "7dbc8e705ca0fa2591d6f7a2fbda6f16953ee5e2f67f4cdfcefc299733f534af",
+          "lines": 8,
+          "subcircuits": 0,
+          "elements": 7,
+          "encrypted": false
+        }
+      ]
+    },
+    {
+      "part": "LM5119",
+      "revision": "snvm961",
+      "url": "https://www.ti.com/lit/zip/snvm961",
+      "archive_sha256": "a8c1e76bff1bda1ae9e055d49068910331b0f5544e5053576be015991050a52e",
+      "archive_bytes": 4574,
+      "files": [
+        {
+          "path": "vendor/LM5119/original/LM5119_PSPICE_TRANS/LM5119_TRANS.LIB",
+          "bytes": 12492,
+          "sha256": "9e2500e808556db9b4d43efef229d8c37ca4835da2fe32be84cfdd3b9321a7a5",
+          "lines": 407,
+          "subcircuits": 25,
+          "elements": 260,
+          "encrypted": false
+        }
+      ]
+    },
+    {
+      "part": "LM5118",
+      "revision": "snvmaj8",
+      "url": "https://www.ti.com/lit/zip/snvmaj8",
+      "archive_sha256": "4fc956df0c1ae6ffc7107ed48033037534385a82a116593e35550f89fd924d25",
+      "archive_bytes": 4878,
+      "files": [
+        {
+          "path": "vendor/LM5118/original/lm5118_trans.lib",
+          "bytes": 15893,
+          "sha256": "ef9f6006050f99569914868562b422befd66b0089472153f76294e5ee4e66709",
+          "lines": 507,
+          "subcircuits": 33,
+          "elements": 237,
+          "encrypted": false
+        }
+      ]
+    },
+    {
+      "part": "TPS7H4001-SP",
+      "revision": "slvmd63b",
+      "url": "https://www.ti.com/lit/zip/slvmd63b",
+      "archive_sha256": "b40ed5fb92078dca231ea25181c04c97b2e41e5bcccba1977f023cc7bab65a86",
+      "archive_bytes": 38377,
+      "files": [
+        {
+          "path": "vendor/TPS7H4001-SP/original/TPS7H4001-SP_TRANS-PSpiceFiles/SCHEMATIC1/Test1/Test1.cir",
+          "bytes": 699,
+          "sha256": "40d4e1e3d964d8908acbcfc21a9b2444176ef135608da0fbcb86ca0d72c5745c",
+          "lines": 19,
+          "subcircuits": 0,
+          "elements": 0,
+          "encrypted": false
+        },
+        {
+          "path": "vendor/TPS7H4001-SP/original/tps7h4001-sp_trans.lib",
+          "bytes": 28634,
+          "sha256": "9ff8ec339721fd79bc1ee16a06273570e96562c1ca04d1095872e8e0c35bccea",
+          "lines": 710,
+          "subcircuits": 43,
+          "elements": 395,
+          "encrypted": false
+        }
+      ]
+    },
+    {
+      "part": "TPS54360",
+      "revision": "slvmct7",
+      "url": "https://www.ti.com/lit/zip/slvmct7",
+      "archive_sha256": "1ee0c24bacdf18ef241fc062dba526ed162c2464efb0b71f4dde0fe2a3e6c492",
+      "archive_bytes": 4928,
+      "files": [
+        {
+          "path": "vendor/TPS54360/original/TPS54360_PSPICE_TRANS/TPS54360_TRANS.LIB",
+          "bytes": 18181,
+          "sha256": "84de74e80f9abcc6cce316de4c7532187e23d198bc988612993136cb38dbec77",
+          "lines": 463,
+          "subcircuits": 24,
+          "elements": 245,
+          "encrypted": false
+        }
+      ]
+    }
+  ]
+}
