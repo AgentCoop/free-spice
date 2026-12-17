@@ -1,0 +1,6 @@
+* RC charging example (future transient regression fixture)
+V1 IN 0 PULSE(0 5 0 1n 1n 1 2)
+R1 IN OUT 1k
+C1 OUT 0 100u
+.TRAN 1m 500m
+.END

@@ -1,0 +1,11 @@
+/bin/
+/build/
+/dist/
+/coverage.out
+*.prof
+*.test
+*.raw
+*.log
+.idea/
+.vscode/
+.DS_Store
